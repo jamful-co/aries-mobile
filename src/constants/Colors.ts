@@ -1,0 +1,21 @@
+enum Colors {
+  PRIMARY_BLUE = '#2969FF',
+  PRIMARY_GREEN = '#2DD4BF',
+  PRIMARY_PURPLE = '#AF8EFF',
+  PRIMARY_ORANGE = '#FF8058',
+  PRIMARY_DARK_BLUE = '#022964',
+  BLACK = '#000000',
+  WHITE = '#FFFFFF',
+  COOL_GREY_5 = '#F3F4F6',
+  COOL_GREY_10 = '#F6FAFE',
+  COOL_GREY_20 = '#E9F0FF',
+  COOL_GREY_50 = '#A8BEE3',
+  COOL_GREY_80 = '#788CAB',
+  COOL_GREY_100 = '#1A4A94',
+  GREY_900 = '#111827',
+  GREY_500 = '#667085',
+  TRANSPARENT = 'transparent',
+  WARNING = '#FF8058',
+}
+
+export default Colors;

@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "497632574645",
+    "project_id": "aries-dev-a6513",
+    "storage_bucket": "aries-dev-a6513.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497632574645:android:4ecc6391e7afc78fc892fc",
+        "android_client_info": {
+          "package_name": "com.lusiolabs.aries.mobile.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "497632574645-74vo83436j2vc0rrane9rrivg98rqe32.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk95MEOIME_mejYhoYS7KleUyXzGKyKYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "497632574645-74vo83436j2vc0rrane9rrivg98rqe32.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "497632574645-3dpg74rt7mnbqua9dng1e1okbse74lpe.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.lusiolabs.aries.mobile.dev"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

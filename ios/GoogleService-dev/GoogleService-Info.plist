@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>497632574645-3dpg74rt7mnbqua9dng1e1okbse74lpe.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.497632574645-3dpg74rt7mnbqua9dng1e1okbse74lpe</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBy08xg5B_YEQnmz9PFstkPB67RTXYVSlw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>497632574645</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.lusiolabs.aries.mobile.dev</string>
+	<key>PROJECT_ID</key>
+	<string>aries-dev-a6513</string>
+	<key>STORAGE_BUCKET</key>
+	<string>aries-dev-a6513.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:497632574645:ios:578a60782ded7276c892fc</string>
+</dict>
+</plist>

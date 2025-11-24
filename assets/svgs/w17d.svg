@@ -1,0 +1,37 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon_&#8;weather_17">
+<path id="Rectangle 23069" d="M28 31.5C28 30.6716 28.6716 30 29.5 30C30.3284 30 31 30.6716 31 31.5V40.5C31 41.3284 30.3284 42 29.5 42C28.6716 42 28 41.3284 28 40.5V31.5Z" fill="#55A1FF"/>
+<g id="Cloud" filter="url(#filter0_i_6817_16399)">
+<path d="M2 17C2 24.732 8.71573 31 17 31H35C41.0751 31 46 26.4035 46 20.7333C46 15.0632 41.0751 10.4667 35 10.4667C33.5422 10.4667 32.1505 10.7314 30.8773 11.2121C30.7763 11.2502 30.6604 11.2077 30.6146 11.1154C28.2329 6.3234 23.0323 3 17 3C8.71573 3 2 9.26801 2 17Z" fill="#D8D8D8"/>
+</g>
+<g id="Cloud (Stroke)" filter="url(#filter1_i_6817_16399)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.2 17C2.2 24.6088 8.81297 30.8 17 30.8H35C40.9779 30.8 45.8 26.2802 45.8 20.7333C45.8 15.1864 40.9779 10.6667 35 10.6667C33.5665 10.6667 32.1988 10.9269 30.948 11.3992C30.7584 11.4708 30.5306 11.3958 30.4355 11.2045C28.0887 6.48278 22.959 3.2 17 3.2C8.81297 3.2 2.2 9.39124 2.2 17ZM17 31C8.71573 31 2 24.732 2 17C2 9.26801 8.71573 3 17 3C23.0323 3 28.2329 6.3234 30.6146 11.1154C30.6604 11.2077 30.7763 11.2502 30.8773 11.2121C32.1505 10.7314 33.5422 10.4667 35 10.4667C41.0751 10.4667 46 15.0632 46 20.7333C46 26.4035 41.0751 31 35 31H17Z" fill="black" fill-opacity="0.04"/>
+</g>
+<path id="Rectangle 23067" d="M16 23.5C16 22.6716 16.6716 22 17.5 22C18.3284 22 19 22.6716 19 23.5V34.5C19 35.3284 18.3284 36 17.5 36C16.6716 36 16 35.3284 16 34.5V23.5Z" fill="#55A1FF"/>
+<path id="Rectangle 23073" d="M34 23.5C34 22.6716 34.6716 22 35.5 22C36.3284 22 37 22.6716 37 23.5V44.5C37 45.3284 36.3284 46 35.5 46C34.6716 46 34 45.3284 34 44.5V23.5Z" fill="#55A1FF"/>
+<path id="Rectangle 23068" d="M22 27.5C22 26.6716 22.6716 26 23.5 26C24.3284 26 25 26.6716 25 27.5V44.5C25 45.3284 24.3284 46 23.5 46C22.6716 46 22 45.3284 22 44.5V27.5Z" fill="#55A1FF"/>
+<path id="Rectangle 23070" d="M16 39.5C16 38.6716 16.6716 38 17.5 38C18.3284 38 19 38.6716 19 39.5V40.5C19 41.3284 18.3284 42 17.5 42C16.6716 42 16 41.3284 16 40.5V39.5Z" fill="#55A1FF"/>
+</g>
+<defs>
+<filter id="filter0_i_6817_16399" x="2" y="3" width="44" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_6817_16399"/>
+</filter>
+<filter id="filter1_i_6817_16399" x="2" y="3" width="44" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_6817_16399"/>
+</filter>
+</defs>
+</svg>

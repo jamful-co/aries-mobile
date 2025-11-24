@@ -1,0 +1,252 @@
+# Customize this file, documentation can be found here:
+# https://docs.fastlane.tools/actions/
+# All available actions: https://docs.fastlane.tools/actions
+# can also be listed using the `fastlane actions` command
+
+# Change the syntax highlighting to Ruby
+# All lines starting with a # are ignored when running `fastlane`
+
+# If you want to automatically update fastlane if a new version is available:
+# update_fastlane
+
+# This is the minimum version number required.
+# Update this, if you use features of a newer version
+fastlane_version "2.213.0"
+
+default_platform :ios
+
+# You should read following references to understand how this configuration is make
+# - http://www.pangers.com/tech/2017/2/3/dynamic-provisioning-profiles-with-fastlane
+# - https://natanrolnik.me/2015/10/21/introduction-to-fastlane-and-integrating-it-with-circleci-to-deploy-beta-with-crashlytics-fabric/
+# - https://github.com/fastlane/fastlane/issues/6358
+
+##################################################################################
+# iOS
+##################################################################################
+
+platform :ios do
+  before_all do
+    if is_ci
+      setup_circle_ci
+    end
+  end
+
+  desc "Bump build number incrementally or set specific version"
+  lane :incrementBuildNumber do |options|
+    increment_build_number(
+      build_number: options.fetch(:build, nil),
+      xcodeproj: ENV["IOS_PROJECT_PATH"],
+      skip_info_plist: true
+    )
+  end
+
+  desc "Set version name"
+  lane :setVersionName do |options|
+    versionName = options[:versionName];
+    project_file_path = "#{ENV["IOS_PROJECT_PATH"]}/project.pbxproj";
+
+    Dir.chdir("..") do
+      sh("sed -i '' 's/MARKETING_VERSION = .*/MARKETING_VERSION = #{versionName};/g' #{project_file_path}")
+    end
+  end
+
+  desc "Register a new device"
+  lane :registerDevice do |options|
+    register_devices(
+      devices: {
+        options[:userName] => options[:deviceId]
+      }
+    )
+  end
+
+  desc "Download or renew certificates and profiles"
+  lane :certificates do |options|
+    force = options.fetch(:forceUpdate, false)
+
+    [ENV["APP_ID_DEV"], ENV["APP_ID_PROD"]].each do |app_identifier|
+      ["development", "adhoc", "appstore"].each do |type|
+        match(app_identifier:app_identifier, type:type, force:force);
+        match(app_identifier:"#{app_identifier}.notificationextension", type:type, force:force);
+      end  
+    end
+  end
+
+  desc "Build application"
+  lane :build do |options|
+    export_method = options[:store] ? 'app-store' : 'ad-hoc'
+
+    app_identifier = ENV[options.fetch(:variant, "dev") == 'dev' ? "APP_ID_DEV" : "APP_ID_PROD"]
+    app_profile_specifier = "match #{export_method.split('-').map{|e| e.capitalize}.join} #{app_identifier}"
+
+    extension_app_identifier = "#{app_identifier}.notificationextension"
+    extension_profile_specifier = "#{app_profile_specifier}.notificationextension"
+
+    build_ios_app(
+      workspace: ENV["IOS_WORKSPACE_PATH"],
+      configuration: "Release",
+      scheme: options[:variant] == 'dev' ? "AriesMobile Dev" : "AriesMobile",
+      clean: options.fetch(:clean, false),
+      output_name: options[:variant] == 'dev' ? "AriesMobile-Dev.ipa" : "AriesMobile.ipa",
+      export_method: export_method,
+      export_options: {
+        signingStyle: "manual",
+        provisioningProfiles: {
+          app_identifier => app_profile_specifier,
+          extension_app_identifier => extension_profile_specifier
+        }
+      },
+    )
+  end
+
+  desc "Upload build artifact to AppCenter or Testflight"
+  lane :distribute do |options|
+    if options[:store]
+      api_key = app_store_connect_api_key(
+        key_id: ENV["APPLE_CONNECT_API_KEY"],
+        issuer_id: ENV["APPLE_CONNECT_API_ISSUER_ID"],
+        key_filepath: "./fastlane/AuthKey_#{ENV["APPLE_CONNECT_API_KEY"]}.p8",
+      )
+  
+      upload_to_testflight(
+        app_identifier: ENV[options[:variant] == 'dev' ? "APP_ID_DEV" : "APP_ID_PROD"],
+        beta_app_feedback_email: "developer@lusiolabs.com",
+        api_key: api_key,
+        skip_submission: true,
+        skip_waiting_for_build_processing: true
+      )  
+    else
+      appcenter_upload(
+        api_token: ENV["APPCENTER_API_TOKEN"],
+        owner_name: ENV["APPCENTER_OWNER_NAME"],
+        app_name: options[:variant] == "dev" ? "Aries-Dev" : "Aries",
+        notify_testers: false,
+      )      
+    end
+  end
+
+  desc "Build Peak Dev app and deploy it to AppCenter"
+  lane :devStaging do |options|
+    certificates()
+    build(store: false, variant: "dev")
+    distribute(store: false, variant: "dev")
+  end
+
+  desc "Build Peak app and deploy it to AppCenter"
+  lane :prodStaging do |options|
+    certificates()
+    build(store: false, variant: "prod")
+    distribute(store: false, variant: "prod")
+  end
+
+  desc "Build Peak Dev app and deploy it to Testflight"
+  lane :devStore do |options|
+    certificates()
+    build(store: true, variant: "dev")
+    distribute(store: true, variant: "dev")
+  end
+
+  desc "Build Peak app and deploy it to Testflight"
+  lane :prodStore do |options|
+    certificates()
+    build(store: true, variant: "prod")
+    distribute(store: true, variant: "prod")
+  end
+
+  after_all do |lane|
+  end
+end
+
+##################################################################################
+# Android
+##################################################################################
+platform :android do
+  before_all do
+  end
+
+  desc "버전 코드를 1 증가한다."
+  lane :incrementVersionCode do |options|
+    gradle(
+      task: "incrementVersionCode",
+      project_dir: ENV["ANDROID_PROJECT_PATH"],
+    )
+  end
+
+  desc "앱 버전을 변경한다."
+  lane :setVersionName do |options|
+    gradle(
+      task: "setVersionName",
+      project_dir: ENV["ANDROID_PROJECT_PATH"],
+      flags: "-PversionName=#{options.fetch(:versionName, 'Unknown version')}",
+    )
+  end
+
+  desc "Build application (PlayStore -> bundle / AppCenter -> apk)"
+  lane :build do |options|
+    gradle(
+      task: options.fetch(:store, true) ? "bundle" : "assemble",
+      flavor: options[:variant].capitalize,
+      build_type: "Release",
+      project_dir: ENV["ANDROID_PROJECT_PATH"],
+    )
+  end
+
+  desc "Upload build artifact to PlayStore or AppCenter"
+  lane :distribute do |options|
+    if options[:store]
+      upload_to_play_store(
+        package_name: ENV[options[:variant] == 'dev' ? "APP_ID_DEV" : "APP_ID_PROD"],
+        aab_paths: Actions.lane_context[SharedValues::GRADLE_ALL_AAB_OUTPUT_PATHS],
+        track: "internal",
+        skip_upload_apk: true,
+        skip_upload_metadata: true,
+        skip_upload_images: true,
+        skip_upload_screenshots: true,
+        skip_upload_changelogs: true,
+      )
+    else
+      appcenter_upload(
+        api_token: ENV["APPCENTER_API_TOKEN"],
+        owner_name: ENV["APPCENTER_OWNER_NAME"],
+        app_name: options[:variant] == "dev" ? "Aries-Dev-1" : "Aries-1",
+        notify_testers: false,
+      )
+    end
+  end
+
+  desc "Build Peak Dev app and deploy it to AppCenter"
+  lane :devStaging do |options|
+    build(store: false, variant: "dev")
+    distribute(store: false, variant: "dev")
+    sh("npm run bugsnag:upload-android -- --variant=devRelease")
+  end
+
+  desc "Build Peak app and deploy it to AppCenter"
+  lane :prodStaging do |options|
+    build(store: false, variant: "prod")
+    distribute(store: false, variant: "prod")
+    sh("npm run bugsnag:upload-android -- --variant=prodRelease")
+  end
+
+  desc "Build Peak Dev app and deploy it to PlayStore"
+  lane :devStore do |options|
+    build(store: true, variant: "dev")
+    distribute(store: true, variant: "dev")
+    sh("npm run bugsnag:upload-android -- --variant=devRelease")
+  end
+
+  desc "Build Peak app and deploy it to PlayStore"
+  lane :prodStore do |options|
+    build(store: true, variant: "prod")
+    distribute(store: true, variant: "prod")
+    sh("npm run bugsnag:upload-android -- --variant=prodRelease")
+  end
+
+  after_all do |lane|
+  end
+end
+
+# More information about multiple platforms in fastlane: https://docs.fastlane.tools/advanced/#control-configuration-by-lane-and-by-platform
+# All available actions: https://docs.fastlane.tools/actions
+
+# fastlane reports which actions are used. No personal data is recorded.
+# Learn more at https://docs.fastlane.tools/#metrics

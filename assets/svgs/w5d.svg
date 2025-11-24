@@ -1,0 +1,38 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon_&#8;weather_5">
+<path id="Circle" d="M28 16C28 22.6274 22.6274 28 16 28C9.37258 28 4 22.6274 4 16C4 9.37258 9.37258 4 16 4C22.6274 4 28 9.37258 28 16Z" fill="#FFCB14"/>
+<path id="Rectangle 23068" d="M33.2112 23.8815C33.4732 23.0956 34.3227 22.6709 35.1086 22.9328C35.8945 23.1948 36.3192 24.0443 36.0573 24.8302L29.4166 44.7526C29.1546 45.5385 28.3051 45.9632 27.5192 45.7013C26.7333 45.4393 26.3085 44.5898 26.5705 43.8039L33.2112 23.8815Z" fill="#55A1FF"/>
+<path id="Rectangle 23069" d="M38.053 28.1379C38.315 27.352 39.1645 26.9272 39.9504 27.1892C40.7363 27.4511 41.161 28.3006 40.8991 29.0865L37.4206 39.5221C37.1586 40.308 36.3092 40.7327 35.5232 40.4708C34.7373 40.2088 34.3126 39.3593 34.5745 38.5734L38.053 28.1379Z" fill="#55A1FF"/>
+<g id="Cloud" filter="url(#filter0_i_6817_16387)">
+<path d="M17 20C17 24.9706 21.2736 29 26.5455 29H38C41.866 29 45 26.0451 45 22.4C45 18.7549 41.866 15.8 38 15.8C37.0951 15.8 36.2303 15.9619 35.4365 16.2566C35.3374 16.2934 35.226 16.2498 35.1786 16.1554C33.6493 13.108 30.3585 11 26.5455 11C21.2736 11 17 15.0294 17 20Z" fill="#D8D8D8"/>
+</g>
+<g id="Cloud (Stroke)" filter="url(#filter1_i_6817_16387)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M17.2 20C17.2 24.8492 21.3729 28.8 26.5455 28.8H38C41.7668 28.8 44.8 25.9237 44.8 22.4C44.8 18.8763 41.7668 16 38 16C37.1191 16 36.2779 16.1576 35.5061 16.4441C35.3119 16.5162 35.0932 16.4311 34.9999 16.2451C33.5053 13.2669 30.2846 11.2 26.5455 11.2C21.3729 11.2 17.2 15.1508 17.2 20ZM26.5455 29C21.2736 29 17 24.9706 17 20C17 15.0294 21.2736 11 26.5455 11C30.3585 11 33.6493 13.108 35.1786 16.1554C35.226 16.2498 35.3374 16.2934 35.4365 16.2566C36.2303 15.9619 37.0951 15.8 38 15.8C41.866 15.8 45 18.7549 45 22.4C45 26.0451 41.866 29 38 29H26.5455Z" fill="black" fill-opacity="0.04"/>
+</g>
+<path id="Rectangle 23075" d="M27.0012 23.7172C27.1977 23.1277 27.994 22.8623 28.78 23.1242C29.5659 23.3862 30.0437 24.0764 29.8472 24.6658L26.7641 33.9155C26.5676 34.505 25.7712 34.7704 24.9853 34.5085C24.1994 34.2465 23.7215 33.5563 23.918 32.9668L27.0012 23.7172Z" fill="#55A1FF"/>
+<path id="Rectangle 23076" d="M22.451 37.3625C22.7129 36.5766 23.5624 36.1518 24.3483 36.4138C25.1342 36.6758 25.559 37.5252 25.297 38.3112L24.9808 39.2598C24.7188 40.0458 23.8693 40.4705 23.0834 40.2085C22.2975 39.9466 21.8728 39.0971 22.1347 38.3112L22.451 37.3625Z" fill="#55A1FF"/>
+<path id="Rectangle 23074" d="M21.6951 23.3293C21.9571 22.5434 22.8065 22.1186 23.5925 22.3806C24.3784 22.6426 24.8031 23.492 24.5412 24.2779L21.0627 34.7135C20.8007 35.4994 19.9512 35.9241 19.1653 35.6622C18.3794 35.4002 17.9547 34.5507 18.2166 33.7648L21.6951 23.3293Z" fill="#55A1FF"/>
+</g>
+<defs>
+<filter id="filter0_i_6817_16387" x="17" y="11" width="28" height="20" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_6817_16387"/>
+</filter>
+<filter id="filter1_i_6817_16387" x="17" y="11" width="28" height="20" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_6817_16387"/>
+</filter>
+</defs>
+</svg>

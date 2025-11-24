@@ -1,0 +1,11 @@
+//
+//  Config.xcconfig
+//  AriesMobile
+//
+//  Created by Daniel Jung on 2023/07/04.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+#include? "tmp.xcconfig"
+

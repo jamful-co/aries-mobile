@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Peak Dev</string>
+    <string name="kakao_app_key">773b6908a49e9d4bb3836fe41b967a40</string>
+    <string name="facebook_app_id">6888321897912640</string>
+    <string name="facebook_client_token">137b53fc36397590230cbbef9a4f7bdb</string>
+    <string name="onesignal_notification_accent_color">FF2969FF</string>
+</resources>

@@ -1,0 +1,38 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon_&#8;weather_16">
+<g id="Cloud" filter="url(#filter0_i_6817_16398)">
+<path d="M2 17C2 24.732 8.71573 31 17 31H35C41.0751 31 46 26.4035 46 20.7333C46 15.0632 41.0751 10.4667 35 10.4667C33.5422 10.4667 32.1505 10.7314 30.8773 11.2121C30.7763 11.2502 30.6604 11.2077 30.6146 11.1154C28.2329 6.3234 23.0323 3 17 3C8.71573 3 2 9.26801 2 17Z" fill="#F1F1F1"/>
+</g>
+<g id="Cloud (Stroke)" filter="url(#filter1_i_6817_16398)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.2 17C2.2 24.6088 8.81297 30.8 17 30.8H35C40.9779 30.8 45.8 26.2802 45.8 20.7333C45.8 15.1864 40.9779 10.6667 35 10.6667C33.5665 10.6667 32.1988 10.9269 30.948 11.3992C30.7584 11.4708 30.5306 11.3958 30.4355 11.2045C28.0887 6.48278 22.959 3.2 17 3.2C8.81297 3.2 2.2 9.39124 2.2 17ZM17 31C8.71573 31 2 24.732 2 17C2 9.26801 8.71573 3 17 3C23.0323 3 28.2329 6.3234 30.6146 11.1154C30.6604 11.2077 30.7763 11.2502 30.8773 11.2121C32.1505 10.7314 33.5422 10.4667 35 10.4667C41.0751 10.4667 46 15.0632 46 20.7333C46 26.4035 41.0751 31 35 31H17Z" fill="black" fill-opacity="0.05"/>
+</g>
+<path id="Rectangle 23067" d="M14 29.5C14 28.6716 14.6716 28 15.5 28C16.3284 28 17 28.6716 17 29.5V34.5C17 35.3284 16.3284 36 15.5 36C14.6716 36 14 35.3284 14 34.5V29.5Z" fill="#55A1FF"/>
+<path id="Rectangle 23070" d="M14 39.5C14 38.6716 14.6716 38 15.5 38C16.3284 38 17 38.6716 17 39.5V40.5C17 41.3284 16.3284 42 15.5 42C14.6716 42 14 41.3284 14 40.5V39.5Z" fill="#55A1FF"/>
+<path id="Rectangle 23072" d="M28 43.5C28 42.6716 28.6716 42 29.5 42C30.3284 42 31 42.6716 31 43.5V44.5C31 45.3284 30.3284 46 29.5 46C28.6716 46 28 45.3284 28 44.5V43.5Z" fill="#55A1FF"/>
+<path id="Rectangle 23073" d="M34 29.5C34 28.6716 34.6716 28 35.5 28C36.3284 28 37 28.6716 37 29.5V40.5C37 41.3284 36.3284 42 35.5 42C34.6716 42 34 41.3284 34 40.5V29.5Z" fill="#55A1FF"/>
+<path id="Rectangle 23069" d="M28 35.5C28 34.6716 28.6716 34 29.5 34C30.3284 34 31 34.6716 31 35.5V38.5C31 39.3284 30.3284 40 29.5 40C28.6716 40 28 39.3284 28 38.5V35.5Z" fill="#55A1FF"/>
+<path id="Rectangle 23068" d="M21 31.5C21 30.6716 21.6716 30 22.5 30C23.3284 30 24 30.6716 24 31.5V40.5C24 41.3284 23.3284 42 22.5 42C21.6716 42 21 41.3284 21 40.5V31.5Z" fill="#55A1FF"/>
+</g>
+<defs>
+<filter id="filter0_i_6817_16398" x="2" y="3" width="44" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_6817_16398"/>
+</filter>
+<filter id="filter1_i_6817_16398" x="2" y="3" width="44" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_6817_16398"/>
+</filter>
+</defs>
+</svg>

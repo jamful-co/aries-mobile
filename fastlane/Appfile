@@ -1,0 +1,6 @@
+# iOS
+apple_id "bot@lusiolabs.com"
+team_id "W2X28SLJUZ"
+
+# Android
+json_key_file "./android/google-service-account.json"

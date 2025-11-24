@@ -1,0 +1,1503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		17843714214980A050625F9B /* Pods_OneSignalNotificationServiceExtension_Dev.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 14C5FC093AC75635AAA0FF49 /* Pods_OneSignalNotificationServiceExtension_Dev.framework */; };
+		4A285B392A6E997100E5CC74 /* WorkoutModule+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A285B372A6E997100E5CC74 /* WorkoutModule+Utils.swift */; };
+		4A285B3A2A6E997100E5CC74 /* WorkoutModule+Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A285B372A6E997100E5CC74 /* WorkoutModule+Utils.swift */; };
+		4A285B3B2A6E997100E5CC74 /* WorkoutModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A285B382A6E997100E5CC74 /* WorkoutModule.swift */; };
+		4A285B3C2A6E997100E5CC74 /* WorkoutModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A285B382A6E997100E5CC74 /* WorkoutModule.swift */; };
+		4A3515E02A780A01007127B9 /* Pretendard-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = A444815C778F419B8A74152E /* Pretendard-Bold.otf */; };
+		4A3515E12A780A01007127B9 /* Pretendard-ExtraBold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 06E93E1D403842E884C94F00 /* Pretendard-ExtraBold.otf */; };
+		4A3515E22A780A01007127B9 /* Pretendard-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 0F399450C6CC44CBAF04CF3F /* Pretendard-Medium.otf */; };
+		4A3515E32A780A01007127B9 /* Pretendard-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = F4659DBBE5D1432CB56192A8 /* Pretendard-Regular.otf */; };
+		4A4919872BC57C9600558D32 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4A4919862BC57C9600558D32 /* PrivacyInfo.xcprivacy */; };
+		4A4919882BC57C9600558D32 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4A4919862BC57C9600558D32 /* PrivacyInfo.xcprivacy */; };
+		4A5261DD2B061A72008E532B /* VoiceGuideModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5261DC2B061A72008E532B /* VoiceGuideModule.swift */; };
+		4A5261DE2B061A72008E532B /* VoiceGuideModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5261DC2B061A72008E532B /* VoiceGuideModule.swift */; };
+		4A75B7442BDB8E2800DFC624 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A75B7432BDB8E2800DFC624 /* NotificationService.swift */; };
+		4A75B7482BDB8E2800DFC624 /* OneSignalNotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4A75B7412BDB8E2800DFC624 /* OneSignalNotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4A86164C2AC41A4C00055E86 /* PhotoModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A86164B2AC41A4C00055E86 /* PhotoModule.swift */; };
+		4A86164D2AC41A4C00055E86 /* PhotoModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A86164B2AC41A4C00055E86 /* PhotoModule.swift */; };
+		4A87AF062BDB9F1600654EB8 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A75B7432BDB8E2800DFC624 /* NotificationService.swift */; };
+		4A8D951B2A5FE8DF00344C1B /* PedometerModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8D951A2A5FE8DF00344C1B /* PedometerModule.swift */; };
+		4A8D951C2A5FE8DF00344C1B /* PedometerModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8D951A2A5FE8DF00344C1B /* PedometerModule.swift */; };
+		4A8D951E2A5FED1700344C1B /* SwiftBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 4A8D951D2A5FED1700344C1B /* SwiftBridge.m */; };
+		4A8D951F2A5FED1700344C1B /* SwiftBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 4A8D951D2A5FED1700344C1B /* SwiftBridge.m */; };
+		4AADAF5D2A726D1E00CCBD05 /* BootSplash.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4AADAF5C2A726D1E00CCBD05 /* BootSplash.storyboard */; };
+		4AADAF5E2A726D1E00CCBD05 /* BootSplash.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4AADAF5C2A726D1E00CCBD05 /* BootSplash.storyboard */; };
+		4AB231E42A53E3F7004951DF /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
+		4AB231E52A53E3F7004951DF /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		4AB231EA2A53E3F7004951DF /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		4AB231F42A53E43D004951DF /* Config.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 4AB231F32A53E43D004951DF /* Config.xcconfig */; };
+		4AB231F52A53E43D004951DF /* Config.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 4AB231F32A53E43D004951DF /* Config.xcconfig */; };
+		4AB4A6DE2BDBCE15001A38AD /* OneSignalNotificationServiceExtension Dev.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4A87AF0F2BDB9F1600654EB8 /* OneSignalNotificationServiceExtension Dev.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4AC22BD82B62017000CE3ACA /* NativeUtilModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC22BD72B62017000CE3ACA /* NativeUtilModule.swift */; };
+		4AC22BD92B62017000CE3ACA /* NativeUtilModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC22BD72B62017000CE3ACA /* NativeUtilModule.swift */; };
+		4AEADD932BDBE05A007625EB /* Info.dev.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4A87AF102BDB9F1600654EB8 /* Info.dev.plist */; };
+		4AEADD942BDBE06D007625EB /* Info.prod.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4A75B7452BDB8E2800DFC624 /* Info.prod.plist */; };
+		4AFA64A62A6E86EF007A720D /* Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AFA64A32A6E86EF007A720D /* Helper.swift */; };
+		4AFA64A72A6E86EF007A720D /* Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AFA64A32A6E86EF007A720D /* Helper.swift */; };
+		81158E51D166DDB6B30B7BAA /* Pods_AriesMobile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0C9C50A7CEDDED20DBAB7A78 /* Pods_AriesMobile.framework */; };
+		835E1778F9B34610AA32FFAC /* Pretendard-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = F4659DBBE5D1432CB56192A8 /* Pretendard-Regular.otf */; };
+		8FF3C19D773E732F824CDF6E /* Pods_AriesMobile_Dev.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DEBBD9A399656F7F9BD0CAE4 /* Pods_AriesMobile_Dev.framework */; };
+		A438E3702D824A91B6D00425 /* Pretendard-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 0F399450C6CC44CBAF04CF3F /* Pretendard-Medium.otf */; };
+		A7179C31E7604E5895E65D3F /* Pretendard-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = A444815C778F419B8A74152E /* Pretendard-Bold.otf */; };
+		B13E9687F386D76A5BE33509 /* Pods_OneSignalNotificationServiceExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 07AEE971CF258A7691C1E5C5 /* Pods_OneSignalNotificationServiceExtension.framework */; };
+		C6EEC1FF2A5BCFC600071659 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = C6EEC1FE2A5BCFC600071659 /* GoogleService-Info.plist */; };
+		C6EEC2012A5BD02800071659 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = C6EEC2002A5BD02800071659 /* GoogleService-Info.plist */; };
+		DC764083B7374698BA45FF67 /* Pretendard-ExtraBold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 06E93E1D403842E884C94F00 /* Pretendard-ExtraBold.otf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4A75B7462BDB8E2800DFC624 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4A75B7402BDB8E2800DFC624;
+			remoteInfo = OneSignalNotificationServiceExtension;
+		};
+		4AB4A6DF2BDBCE15001A38AD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4A87AF032BDB9F1600654EB8;
+			remoteInfo = "OneSignalNotificationServiceExtension Dev";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4AFAB6722B649A69001589E1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4A75B7482BDB8E2800DFC624 /* OneSignalNotificationServiceExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AFAB6852B64A019001589E1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4AB4A6DE2BDBCE15001A38AD /* OneSignalNotificationServiceExtension Dev.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		06E93E1D403842E884C94F00 /* Pretendard-ExtraBold.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Pretendard-ExtraBold.otf"; path = "../assets/fonts/Pretendard-ExtraBold.otf"; sourceTree = "<group>"; };
+		07AEE971CF258A7691C1E5C5 /* Pods_OneSignalNotificationServiceExtension.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_OneSignalNotificationServiceExtension.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B5FA878A7520B5745FF4F82 /* Pods-AriesMobile Dev.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AriesMobile Dev.release.xcconfig"; path = "Target Support Files/Pods-AriesMobile Dev/Pods-AriesMobile Dev.release.xcconfig"; sourceTree = "<group>"; };
+		0C9C50A7CEDDED20DBAB7A78 /* Pods_AriesMobile.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AriesMobile.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		0F399450C6CC44CBAF04CF3F /* Pretendard-Medium.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Pretendard-Medium.otf"; path = "../assets/fonts/Pretendard-Medium.otf"; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* AriesMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AriesMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = AriesMobile/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = AriesMobile/AppDelegate.mm; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = AriesMobile/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.prod.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.prod.plist; path = AriesMobile/Info.prod.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = AriesMobile/main.m; sourceTree = "<group>"; };
+		14C5FC093AC75635AAA0FF49 /* Pods_OneSignalNotificationServiceExtension_Dev.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_OneSignalNotificationServiceExtension_Dev.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		45231BA19062431BC41747B0 /* Pods-OneSignalNotificationServiceExtension.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneSignalNotificationServiceExtension.release.xcconfig"; path = "Target Support Files/Pods-OneSignalNotificationServiceExtension/Pods-OneSignalNotificationServiceExtension.release.xcconfig"; sourceTree = "<group>"; };
+		4A285B372A6E997100E5CC74 /* WorkoutModule+Utils.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "WorkoutModule+Utils.swift"; sourceTree = "<group>"; };
+		4A285B382A6E997100E5CC74 /* WorkoutModule.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutModule.swift; sourceTree = "<group>"; };
+		4A4919862BC57C9600558D32 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		4A5261DC2B061A72008E532B /* VoiceGuideModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceGuideModule.swift; sourceTree = "<group>"; };
+		4A75B7412BDB8E2800DFC624 /* OneSignalNotificationServiceExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OneSignalNotificationServiceExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A75B7432BDB8E2800DFC624 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		4A75B7452BDB8E2800DFC624 /* Info.prod.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.prod.plist; sourceTree = "<group>"; };
+		4A86164B2AC41A4C00055E86 /* PhotoModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoModule.swift; sourceTree = "<group>"; };
+		4A87AF0F2BDB9F1600654EB8 /* OneSignalNotificationServiceExtension Dev.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "OneSignalNotificationServiceExtension Dev.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A87AF102BDB9F1600654EB8 /* Info.dev.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.dev.plist; sourceTree = "<group>"; };
+		4A8D951A2A5FE8DF00344C1B /* PedometerModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PedometerModule.swift; sourceTree = "<group>"; };
+		4A8D951D2A5FED1700344C1B /* SwiftBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SwiftBridge.m; sourceTree = "<group>"; };
+		4A8D95202A5FEDD100344C1B /* AriesMobile-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "AriesMobile-Bridging-Header.h"; path = "AriesMobile/AriesMobile-Bridging-Header.h"; sourceTree = "<group>"; };
+		4A8D95252A64CE1300344C1B /* AriesMobile.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = AriesMobile.entitlements; path = AriesMobile/AriesMobile.entitlements; sourceTree = "<group>"; };
+		4A8D95262A64E6FD00344C1B /* AriesMobile Dev.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; name = "AriesMobile Dev.entitlements"; path = "AriesMobile/AriesMobile Dev.entitlements"; sourceTree = "<group>"; };
+		4AADAF5C2A726D1E00CCBD05 /* BootSplash.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = BootSplash.storyboard; path = AriesMobile/BootSplash.storyboard; sourceTree = "<group>"; };
+		4AB231F12A53E3F7004951DF /* AriesMobile Dev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AriesMobile Dev.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AB231F32A53E43D004951DF /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		4AB231F62A53E64E004951DF /* Info.dev.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.dev.plist; path = AriesMobile/Info.dev.plist; sourceTree = "<group>"; };
+		4AC22BD72B62017000CE3ACA /* NativeUtilModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeUtilModule.swift; sourceTree = "<group>"; };
+		4AFA64A22A6E86EE007A720D /* WeatherModule.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WeatherModule.swift; sourceTree = "<group>"; };
+		4AFA64A32A6E86EF007A720D /* Helper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Helper.swift; sourceTree = "<group>"; };
+		4EC224CDE816C8A104435FC5 /* Pods-AriesMobile-OneSignalNotificationServiceExtension.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AriesMobile-OneSignalNotificationServiceExtension.release.xcconfig"; path = "Target Support Files/Pods-AriesMobile-OneSignalNotificationServiceExtension/Pods-AriesMobile-OneSignalNotificationServiceExtension.release.xcconfig"; sourceTree = "<group>"; };
+		576B1F449CAD31FBDB4BC8EF /* Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev.release.xcconfig"; path = "Target Support Files/Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev/Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev.release.xcconfig"; sourceTree = "<group>"; };
+		5E29FFFEC99F9D5FD693B8C1 /* Pods-OneSignalNotificationServiceExtension Dev.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneSignalNotificationServiceExtension Dev.release.xcconfig"; path = "Target Support Files/Pods-OneSignalNotificationServiceExtension Dev/Pods-OneSignalNotificationServiceExtension Dev.release.xcconfig"; sourceTree = "<group>"; };
+		706DA46F0C986540D468CA54 /* Pods-OneSignalNotificationServiceExtension Dev.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneSignalNotificationServiceExtension Dev.debug.xcconfig"; path = "Target Support Files/Pods-OneSignalNotificationServiceExtension Dev/Pods-OneSignalNotificationServiceExtension Dev.debug.xcconfig"; sourceTree = "<group>"; };
+		75F6A99ED03CC9C24AFCDE4F /* Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev.debug.xcconfig"; path = "Target Support Files/Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev/Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev.debug.xcconfig"; sourceTree = "<group>"; };
+		A444815C778F419B8A74152E /* Pretendard-Bold.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Pretendard-Bold.otf"; path = "../assets/fonts/Pretendard-Bold.otf"; sourceTree = "<group>"; };
+		B4242A1DE3DD235154A56141 /* Pods-AriesMobile Dev.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AriesMobile Dev.debug.xcconfig"; path = "Target Support Files/Pods-AriesMobile Dev/Pods-AriesMobile Dev.debug.xcconfig"; sourceTree = "<group>"; };
+		BE9D5F3F37D12B0F81FA5610 /* Pods-AriesMobile-OneSignalNotificationServiceExtension.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AriesMobile-OneSignalNotificationServiceExtension.debug.xcconfig"; path = "Target Support Files/Pods-AriesMobile-OneSignalNotificationServiceExtension/Pods-AriesMobile-OneSignalNotificationServiceExtension.debug.xcconfig"; sourceTree = "<group>"; };
+		C6EEC1FE2A5BCFC600071659 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		C6EEC2002A5BD02800071659 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		D080F0FCD006B909B0F8AA99 /* Pods-OneSignalNotificationServiceExtension.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneSignalNotificationServiceExtension.debug.xcconfig"; path = "Target Support Files/Pods-OneSignalNotificationServiceExtension/Pods-OneSignalNotificationServiceExtension.debug.xcconfig"; sourceTree = "<group>"; };
+		DEBBD9A399656F7F9BD0CAE4 /* Pods_AriesMobile_Dev.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AriesMobile_Dev.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E48C020DB27AED2DB4FE97F1 /* Pods-AriesMobile.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AriesMobile.debug.xcconfig"; path = "Target Support Files/Pods-AriesMobile/Pods-AriesMobile.debug.xcconfig"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F4659DBBE5D1432CB56192A8 /* Pretendard-Regular.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Pretendard-Regular.otf"; path = "../assets/fonts/Pretendard-Regular.otf"; sourceTree = "<group>"; };
+		FBDAB42660A18EDF99C86389 /* Pods-AriesMobile.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AriesMobile.release.xcconfig"; path = "Target Support Files/Pods-AriesMobile/Pods-AriesMobile.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81158E51D166DDB6B30B7BAA /* Pods_AriesMobile.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A75B73E2BDB8E2800DFC624 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B13E9687F386D76A5BE33509 /* Pods_OneSignalNotificationServiceExtension.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A87AF072BDB9F1600654EB8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17843714214980A050625F9B /* Pods_OneSignalNotificationServiceExtension_Dev.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB231E62A53E3F7004951DF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FF3C19D773E732F824CDF6E /* Pods_AriesMobile_Dev.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13B07FAE1A68108700A75B9A /* AriesMobile */ = {
+			isa = PBXGroup;
+			children = (
+				C67F5B802A68FD5F001BF0FE /* NativeModules */,
+				4A8D95262A64E6FD00344C1B /* AriesMobile Dev.entitlements */,
+				4A8D95252A64CE1300344C1B /* AriesMobile.entitlements */,
+				4A8D95202A5FEDD100344C1B /* AriesMobile-Bridging-Header.h */,
+				C6EEC1FD2A5BCED200071659 /* GoogleService-dev */,
+				C6EEC1FB2A5BCE8A00071659 /* GoogleService-prod */,
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.mm */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				4AB231F62A53E64E004951DF /* Info.dev.plist */,
+				13B07FB61A68108700A75B9A /* Info.prod.plist */,
+				4AADAF5C2A726D1E00CCBD05 /* BootSplash.storyboard */,
+				13B07FB71A68108700A75B9A /* main.m */,
+				4A4919862BC57C9600558D32 /* PrivacyInfo.xcprivacy */,
+			);
+			name = AriesMobile;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				0C9C50A7CEDDED20DBAB7A78 /* Pods_AriesMobile.framework */,
+				DEBBD9A399656F7F9BD0CAE4 /* Pods_AriesMobile_Dev.framework */,
+				07AEE971CF258A7691C1E5C5 /* Pods_OneSignalNotificationServiceExtension.framework */,
+				14C5FC093AC75635AAA0FF49 /* Pods_OneSignalNotificationServiceExtension_Dev.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4A75B7422BDB8E2800DFC624 /* OneSignalNotificationServiceExtension */ = {
+			isa = PBXGroup;
+			children = (
+				4A75B7432BDB8E2800DFC624 /* NotificationService.swift */,
+				4A75B7452BDB8E2800DFC624 /* Info.prod.plist */,
+				4A87AF102BDB9F1600654EB8 /* Info.dev.plist */,
+			);
+			path = OneSignalNotificationServiceExtension;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				4AB231F32A53E43D004951DF /* Config.xcconfig */,
+				13B07FAE1A68108700A75B9A /* AriesMobile */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				4A75B7422BDB8E2800DFC624 /* OneSignalNotificationServiceExtension */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				91341E2FFC5243B18B91107B /* Resources */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* AriesMobile.app */,
+				4AB231F12A53E3F7004951DF /* AriesMobile Dev.app */,
+				4A75B7412BDB8E2800DFC624 /* OneSignalNotificationServiceExtension.appex */,
+				4A87AF0F2BDB9F1600654EB8 /* OneSignalNotificationServiceExtension Dev.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		91341E2FFC5243B18B91107B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A444815C778F419B8A74152E /* Pretendard-Bold.otf */,
+				06E93E1D403842E884C94F00 /* Pretendard-ExtraBold.otf */,
+				0F399450C6CC44CBAF04CF3F /* Pretendard-Medium.otf */,
+				F4659DBBE5D1432CB56192A8 /* Pretendard-Regular.otf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				E48C020DB27AED2DB4FE97F1 /* Pods-AriesMobile.debug.xcconfig */,
+				FBDAB42660A18EDF99C86389 /* Pods-AriesMobile.release.xcconfig */,
+				B4242A1DE3DD235154A56141 /* Pods-AriesMobile Dev.debug.xcconfig */,
+				0B5FA878A7520B5745FF4F82 /* Pods-AriesMobile Dev.release.xcconfig */,
+				D080F0FCD006B909B0F8AA99 /* Pods-OneSignalNotificationServiceExtension.debug.xcconfig */,
+				45231BA19062431BC41747B0 /* Pods-OneSignalNotificationServiceExtension.release.xcconfig */,
+				706DA46F0C986540D468CA54 /* Pods-OneSignalNotificationServiceExtension Dev.debug.xcconfig */,
+				5E29FFFEC99F9D5FD693B8C1 /* Pods-OneSignalNotificationServiceExtension Dev.release.xcconfig */,
+				75F6A99ED03CC9C24AFCDE4F /* Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev.debug.xcconfig */,
+				576B1F449CAD31FBDB4BC8EF /* Pods-AriesMobile Dev-OneSignalNotificationServiceExtension Dev.release.xcconfig */,
+				BE9D5F3F37D12B0F81FA5610 /* Pods-AriesMobile-OneSignalNotificationServiceExtension.debug.xcconfig */,
+				4EC224CDE816C8A104435FC5 /* Pods-AriesMobile-OneSignalNotificationServiceExtension.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		C67F5B802A68FD5F001BF0FE /* NativeModules */ = {
+			isa = PBXGroup;
+			children = (
+				4A285B382A6E997100E5CC74 /* WorkoutModule.swift */,
+				4A285B372A6E997100E5CC74 /* WorkoutModule+Utils.swift */,
+				4A8D951D2A5FED1700344C1B /* SwiftBridge.m */,
+				4A8D951A2A5FE8DF00344C1B /* PedometerModule.swift */,
+				4AFA64A22A6E86EE007A720D /* WeatherModule.swift */,
+				4AFA64A32A6E86EF007A720D /* Helper.swift */,
+				4A86164B2AC41A4C00055E86 /* PhotoModule.swift */,
+				4A5261DC2B061A72008E532B /* VoiceGuideModule.swift */,
+				4AC22BD72B62017000CE3ACA /* NativeUtilModule.swift */,
+			);
+			path = NativeModules;
+			sourceTree = "<group>";
+		};
+		C6EEC1FB2A5BCE8A00071659 /* GoogleService-prod */ = {
+			isa = PBXGroup;
+			children = (
+				C6EEC2002A5BD02800071659 /* GoogleService-Info.plist */,
+			);
+			path = "GoogleService-prod";
+			sourceTree = "<group>";
+		};
+		C6EEC1FD2A5BCED200071659 /* GoogleService-dev */ = {
+			isa = PBXGroup;
+			children = (
+				C6EEC1FE2A5BCFC600071659 /* GoogleService-Info.plist */,
+			);
+			path = "GoogleService-dev";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		13B07F861A680F5B00A75B9A /* AriesMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "AriesMobile" */;
+			buildPhases = (
+				53456702EFD908FF3B03DB80 /* [CP] Check Pods Manifest.lock */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				4AFAB6722B649A69001589E1 /* Embed Foundation Extensions */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				13464DD25A2CEE4FEDF53B7B /* [CP] Embed Pods Frameworks */,
+				ECD74EC2B81111E721502FA0 /* [CP] Copy Pods Resources */,
+				9D4F5EF069494495A395F914 /* Upload source maps to Bugsnag */,
+				E79E3C4C986D6AE4CE57BD7E /* Upload Bugsnag dSYM */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A75B7472BDB8E2800DFC624 /* PBXTargetDependency */,
+			);
+			name = AriesMobile;
+			productName = AriesMobile;
+			productReference = 13B07F961A680F5B00A75B9A /* AriesMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4A75B7402BDB8E2800DFC624 /* OneSignalNotificationServiceExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A75B74B2BDB8E2800DFC624 /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension" */;
+			buildPhases = (
+				91383F62AD1FAF2E8143F8BE /* [CP] Check Pods Manifest.lock */,
+				4A75B73D2BDB8E2800DFC624 /* Sources */,
+				4A75B73E2BDB8E2800DFC624 /* Frameworks */,
+				4A75B73F2BDB8E2800DFC624 /* Resources */,
+				07FE13A3F6B9C8521A43F192 /* [CP] Copy Pods Resources */,
+				E2EAF88C9DCA9BD0B08D3ED1 /* Upload Bugsnag dSYM */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OneSignalNotificationServiceExtension;
+			productName = OneSignalNotificationServiceExtension;
+			productReference = 4A75B7412BDB8E2800DFC624 /* OneSignalNotificationServiceExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		4A87AF032BDB9F1600654EB8 /* OneSignalNotificationServiceExtension Dev */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A87AF0C2BDB9F1600654EB8 /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension Dev" */;
+			buildPhases = (
+				4A87AF042BDB9F1600654EB8 /* [CP] Check Pods Manifest.lock */,
+				4A87AF052BDB9F1600654EB8 /* Sources */,
+				4A87AF072BDB9F1600654EB8 /* Frameworks */,
+				4A87AF092BDB9F1600654EB8 /* Resources */,
+				4A87AF0A2BDB9F1600654EB8 /* [CP] Copy Pods Resources */,
+				4A87AF0B2BDB9F1600654EB8 /* Upload Bugsnag dSYM */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "OneSignalNotificationServiceExtension Dev";
+			productName = OneSignalNotificationServiceExtension;
+			productReference = 4A87AF0F2BDB9F1600654EB8 /* OneSignalNotificationServiceExtension Dev.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		4AB231E02A53E3F7004951DF /* AriesMobile Dev */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4AB231EE2A53E3F7004951DF /* Build configuration list for PBXNativeTarget "AriesMobile Dev" */;
+			buildPhases = (
+				ABA232D85F85700F76795924 /* [CP] Check Pods Manifest.lock */,
+				4AB231E32A53E3F7004951DF /* Sources */,
+				4AB231E62A53E3F7004951DF /* Frameworks */,
+				4AB231E82A53E3F7004951DF /* Resources */,
+				4AFAB6852B64A019001589E1 /* Embed Foundation Extensions */,
+				4AB231EB2A53E3F7004951DF /* Bundle React Native code and images */,
+				92A282BA4B0FB59AA3C6FFBD /* [CP] Embed Pods Frameworks */,
+				88D548FD7DB6C58F314BC15F /* [CP] Copy Pods Resources */,
+				C63222342A55499A009892DA /* Upload source maps to Bugsnag */,
+				16B7446E58E9B2C89372171D /* Upload Bugsnag dSYM */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4AB4A6E02BDBCE15001A38AD /* PBXTargetDependency */,
+			);
+			name = "AriesMobile Dev";
+			productName = AriesMobile;
+			productReference = 4AB231F12A53E3F7004951DF /* AriesMobile Dev.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1430;
+					};
+					4A75B7402BDB8E2800DFC624 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					4AB231E02A53E3F7004951DF = {
+						LastSwiftMigration = 1430;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "AriesMobile" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = ko;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ko,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* AriesMobile */,
+				4AB231E02A53E3F7004951DF /* AriesMobile Dev */,
+				4A75B7402BDB8E2800DFC624 /* OneSignalNotificationServiceExtension */,
+				4A87AF032BDB9F1600654EB8 /* OneSignalNotificationServiceExtension Dev */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AADAF5D2A726D1E00CCBD05 /* BootSplash.storyboard in Resources */,
+				C6EEC2012A5BD02800071659 /* GoogleService-Info.plist in Resources */,
+				4AB231F42A53E43D004951DF /* Config.xcconfig in Resources */,
+				4A4919872BC57C9600558D32 /* PrivacyInfo.xcprivacy in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				A7179C31E7604E5895E65D3F /* Pretendard-Bold.otf in Resources */,
+				DC764083B7374698BA45FF67 /* Pretendard-ExtraBold.otf in Resources */,
+				A438E3702D824A91B6D00425 /* Pretendard-Medium.otf in Resources */,
+				835E1778F9B34610AA32FFAC /* Pretendard-Regular.otf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A75B73F2BDB8E2800DFC624 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AEADD942BDBE06D007625EB /* Info.prod.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A87AF092BDB9F1600654EB8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AEADD932BDBE05A007625EB /* Info.dev.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB231E82A53E3F7004951DF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AADAF5E2A726D1E00CCBD05 /* BootSplash.storyboard in Resources */,
+				C6EEC1FF2A5BCFC600071659 /* GoogleService-Info.plist in Resources */,
+				4AB231F52A53E43D004951DF /* Config.xcconfig in Resources */,
+				4A4919882BC57C9600558D32 /* PrivacyInfo.xcprivacy in Resources */,
+				4AB231EA2A53E3F7004951DF /* Images.xcassets in Resources */,
+				4A3515E02A780A01007127B9 /* Pretendard-Bold.otf in Resources */,
+				4A3515E12A780A01007127B9 /* Pretendard-ExtraBold.otf in Resources */,
+				4A3515E22A780A01007127B9 /* Pretendard-Medium.otf in Resources */,
+				4A3515E32A780A01007127B9 /* Pretendard-Regular.otf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export EXTRA_PACKAGER_ARGS=\"--sourcemap-output $TMPDIR/$(md5 -qs \"$CONFIGURATION_BUILD_DIR\")-main.jsbundle.map\"\nset -e\n\nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"../node_modules/react-native/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		07FE13A3F6B9C8521A43F192 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-OneSignalNotificationServiceExtension/Pods-OneSignalNotificationServiceExtension-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-OneSignalNotificationServiceExtension/Pods-OneSignalNotificationServiceExtension-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-OneSignalNotificationServiceExtension/Pods-OneSignalNotificationServiceExtension-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		13464DD25A2CEE4FEDF53B7B /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AriesMobile/Pods-AriesMobile-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AriesMobile/Pods-AriesMobile-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AriesMobile/Pods-AriesMobile-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		16B7446E58E9B2C89372171D /* Upload Bugsnag dSYM */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${INFOPLIST_PATH}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"${PODS_ROOT}/Mapbox-iOS-SDK/dynamic/Mapbox.framework.dSYM/Contents/Resources/DWARF/Mapbox",
+				"${BUILT_PRODUCTS_DIR}/MapboxMaps/MapboxMaps.framework.dSYM/Contents/Resources/DWARF/MapboxMaps",
+				"${BUILT_PRODUCTS_DIR}/Turf/Turf.framework.dSYM/Contents/Resources/DWARF/Turf",
+			);
+			name = "Upload Bugsnag dSYM";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = "/usr/bin/env ruby";
+			shellScript = "# Set DISABLE_COCOAPODS_BUGSNAG=YES via Xcode's Build Settings, xcconfig or xcodebuild to skip upload\nif ENV['DISABLE_COCOAPODS_BUGSNAG'] == 'YES'\n  puts 'Skipping dSYM upload'\n  return\nend\n\n# Attempt to get the API key from an environment variable (or Xcode build setting)\napi_key = ENV[\"BUGSNAG_API_KEY\"]\n\n# If not present, attempt to lookup the value from the Info.plist\nunless api_key\n  info_plist_path = \"#{ENV[\"BUILT_PRODUCTS_DIR\"]}/#{ENV[\"INFOPLIST_PATH\"]}\"\n  plist_buddy_response = `/usr/libexec/PlistBuddy -c \"print :bugsnag:apiKey\" \"#{info_plist_path}\"`\n  plist_buddy_response = `/usr/libexec/PlistBuddy -c \"print :BugsnagAPIKey\" \"#{info_plist_path}\"` if !$?.success?\n  api_key = plist_buddy_response if $?.success?\nend\n\nfail(\"No Bugsnag API key detected - add your key to your Info.plist or BUGSNAG_API_KEY environment variable\") unless api_key\n\nif ENV['ENABLE_USER_SCRIPT_SANDBOXING'] == 'YES'\n  count = ENV['SCRIPT_INPUT_FILE_COUNT'].to_i\n  abort 'error: dSYMs must be specified as build phase \"Input Files\" because ENABLE_USER_SCRIPT_SANDBOXING is enabled' unless count > 0\n  dsyms = []\n  for i in 0 .. count - 1\n    file = ENV[\"SCRIPT_INPUT_FILE_#{i}\"]\n    next if file.end_with? '.plist'\n    if File.exist? file\n      dsyms.append file\n    else\n      abort \"error: cannot read #{file}\" unless ENV['DEBUG_INFORMATION_FORMAT'] != 'dwarf-with-dsym'\n    end\n  end\nelse\n  dsyms = Dir[\"#{ENV['DWARF_DSYM_FOLDER_PATH']}/*/Contents/Resources/DWARF/*\"]\nend\n\ndsyms.each do |dsym|\n  Process.detach Process.spawn('/usr/bin/curl', '--http1.1',\n    '-F', \"apiKey=#{api_key}\",\n    '-F', \"dsym=@#{dsym}\",\n    '-F', \"projectRoot=#{ENV['PROJECT_DIR']}\",\n    'https://upload.bugsnag.com/',\n    %i[err out] => :close\n  )\nend\n";
+			showEnvVarsInLog = 0;
+		};
+		4A87AF042BDB9F1600654EB8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-OneSignalNotificationServiceExtension Dev-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		4A87AF0A2BDB9F1600654EB8 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-OneSignalNotificationServiceExtension Dev/Pods-OneSignalNotificationServiceExtension Dev-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-OneSignalNotificationServiceExtension Dev/Pods-OneSignalNotificationServiceExtension Dev-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-OneSignalNotificationServiceExtension Dev/Pods-OneSignalNotificationServiceExtension Dev-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		4A87AF0B2BDB9F1600654EB8 /* Upload Bugsnag dSYM */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${INFOPLIST_PATH}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"${BUILT_PRODUCTS_DIR}/MapboxMaps/MapboxMaps.framework.dSYM/Contents/Resources/DWARF/MapboxMaps",
+				"${BUILT_PRODUCTS_DIR}/Turf/Turf.framework.dSYM/Contents/Resources/DWARF/Turf",
+			);
+			name = "Upload Bugsnag dSYM";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = "/usr/bin/env ruby";
+			shellScript = "# Set DISABLE_COCOAPODS_BUGSNAG=YES via Xcode's Build Settings, xcconfig or xcodebuild to skip upload\nif ENV['DISABLE_COCOAPODS_BUGSNAG'] == 'YES'\n  puts 'Skipping dSYM upload'\n  return\nend\n\n# Attempt to get the API key from an environment variable (or Xcode build setting)\napi_key = ENV[\"BUGSNAG_API_KEY\"]\n\n# If not present, attempt to lookup the value from the Info.plist\nunless api_key\n  info_plist_path = \"#{ENV[\"BUILT_PRODUCTS_DIR\"]}/#{ENV[\"INFOPLIST_PATH\"]}\"\n  plist_buddy_response = `/usr/libexec/PlistBuddy -c \"print :bugsnag:apiKey\" \"#{info_plist_path}\"`\n  plist_buddy_response = `/usr/libexec/PlistBuddy -c \"print :BugsnagAPIKey\" \"#{info_plist_path}\"` if !$?.success?\n  api_key = plist_buddy_response if $?.success?\nend\n\nfail(\"No Bugsnag API key detected - add your key to your Info.plist or BUGSNAG_API_KEY environment variable\") unless api_key\n\nif ENV['ENABLE_USER_SCRIPT_SANDBOXING'] == 'YES'\n  count = ENV['SCRIPT_INPUT_FILE_COUNT'].to_i\n  abort 'error: dSYMs must be specified as build phase \"Input Files\" because ENABLE_USER_SCRIPT_SANDBOXING is enabled' unless count > 0\n  dsyms = []\n  for i in 0 .. count - 1\n    file = ENV[\"SCRIPT_INPUT_FILE_#{i}\"]\n    next if file.end_with? '.plist'\n    if File.exist? file\n      dsyms.append file\n    else\n      abort \"error: cannot read #{file}\" unless ENV['DEBUG_INFORMATION_FORMAT'] != 'dwarf-with-dsym'\n    end\n  end\nelse\n  dsyms = Dir[\"#{ENV['DWARF_DSYM_FOLDER_PATH']}/*/Contents/Resources/DWARF/*\"]\nend\n\ndsyms.each do |dsym|\n  Process.detach Process.spawn('/usr/bin/curl', '--http1.1',\n    '-F', \"apiKey=#{api_key}\",\n    '-F', \"dsym=@#{dsym}\",\n    '-F', \"projectRoot=#{ENV['PROJECT_DIR']}\",\n    'https://upload.bugsnag.com/',\n    %i[err out] => :close\n  )\nend\n";
+			showEnvVarsInLog = 0;
+		};
+		4AB231EB2A53E3F7004951DF /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export EXTRA_PACKAGER_ARGS=\"--sourcemap-output $TMPDIR/$(md5 -qs \"$CONFIGURATION_BUILD_DIR\")-main.jsbundle.map\"\nset -e\n\nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"../node_modules/react-native/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		53456702EFD908FF3B03DB80 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AriesMobile-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		88D548FD7DB6C58F314BC15F /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AriesMobile Dev/Pods-AriesMobile Dev-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AriesMobile Dev/Pods-AriesMobile Dev-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AriesMobile Dev/Pods-AriesMobile Dev-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		91383F62AD1FAF2E8143F8BE /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-OneSignalNotificationServiceExtension-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		92A282BA4B0FB59AA3C6FFBD /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AriesMobile Dev/Pods-AriesMobile Dev-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AriesMobile Dev/Pods-AriesMobile Dev-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AriesMobile Dev/Pods-AriesMobile Dev-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9D4F5EF069494495A395F914 /* Upload source maps to Bugsnag */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Upload source maps to Bugsnag";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "SOURCE_MAP=\"$TMPDIR/$(md5 -qs \"$CONFIGURATION_BUILD_DIR\")-main.jsbundle.map\" ../node_modules/@bugsnag/react-native/bugsnag-react-native-xcode.sh\n";
+		};
+		ABA232D85F85700F76795924 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AriesMobile Dev-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C63222342A55499A009892DA /* Upload source maps to Bugsnag */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Upload source maps to Bugsnag";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "SOURCE_MAP=\"$TMPDIR/$(md5 -qs \"$CONFIGURATION_BUILD_DIR\")-main.jsbundle.map\" ../node_modules/@bugsnag/react-native/bugsnag-react-native-xcode.sh\n";
+		};
+		E2EAF88C9DCA9BD0B08D3ED1 /* Upload Bugsnag dSYM */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${INFOPLIST_PATH}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"${BUILT_PRODUCTS_DIR}/MapboxMaps/MapboxMaps.framework.dSYM/Contents/Resources/DWARF/MapboxMaps",
+				"${BUILT_PRODUCTS_DIR}/Turf/Turf.framework.dSYM/Contents/Resources/DWARF/Turf",
+			);
+			name = "Upload Bugsnag dSYM";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = "/usr/bin/env ruby";
+			shellScript = "# Set DISABLE_COCOAPODS_BUGSNAG=YES via Xcode's Build Settings, xcconfig or xcodebuild to skip upload\nif ENV['DISABLE_COCOAPODS_BUGSNAG'] == 'YES'\n  puts 'Skipping dSYM upload'\n  return\nend\n\n# Attempt to get the API key from an environment variable (or Xcode build setting)\napi_key = ENV[\"BUGSNAG_API_KEY\"]\n\n# If not present, attempt to lookup the value from the Info.plist\nunless api_key\n  info_plist_path = \"#{ENV[\"BUILT_PRODUCTS_DIR\"]}/#{ENV[\"INFOPLIST_PATH\"]}\"\n  plist_buddy_response = `/usr/libexec/PlistBuddy -c \"print :bugsnag:apiKey\" \"#{info_plist_path}\"`\n  plist_buddy_response = `/usr/libexec/PlistBuddy -c \"print :BugsnagAPIKey\" \"#{info_plist_path}\"` if !$?.success?\n  api_key = plist_buddy_response if $?.success?\nend\n\nfail(\"No Bugsnag API key detected - add your key to your Info.plist or BUGSNAG_API_KEY environment variable\") unless api_key\n\nif ENV['ENABLE_USER_SCRIPT_SANDBOXING'] == 'YES'\n  count = ENV['SCRIPT_INPUT_FILE_COUNT'].to_i\n  abort 'error: dSYMs must be specified as build phase \"Input Files\" because ENABLE_USER_SCRIPT_SANDBOXING is enabled' unless count > 0\n  dsyms = []\n  for i in 0 .. count - 1\n    file = ENV[\"SCRIPT_INPUT_FILE_#{i}\"]\n    next if file.end_with? '.plist'\n    if File.exist? file\n      dsyms.append file\n    else\n      abort \"error: cannot read #{file}\" unless ENV['DEBUG_INFORMATION_FORMAT'] != 'dwarf-with-dsym'\n    end\n  end\nelse\n  dsyms = Dir[\"#{ENV['DWARF_DSYM_FOLDER_PATH']}/*/Contents/Resources/DWARF/*\"]\nend\n\ndsyms.each do |dsym|\n  Process.detach Process.spawn('/usr/bin/curl', '--http1.1',\n    '-F', \"apiKey=#{api_key}\",\n    '-F', \"dsym=@#{dsym}\",\n    '-F', \"projectRoot=#{ENV['PROJECT_DIR']}\",\n    'https://upload.bugsnag.com/',\n    %i[err out] => :close\n  )\nend\n";
+			showEnvVarsInLog = 0;
+		};
+		E79E3C4C986D6AE4CE57BD7E /* Upload Bugsnag dSYM */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${INFOPLIST_PATH}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"${PODS_ROOT}/Mapbox-iOS-SDK/dynamic/Mapbox.framework.dSYM/Contents/Resources/DWARF/Mapbox",
+				"${BUILT_PRODUCTS_DIR}/MapboxMaps/MapboxMaps.framework.dSYM/Contents/Resources/DWARF/MapboxMaps",
+				"${BUILT_PRODUCTS_DIR}/Turf/Turf.framework.dSYM/Contents/Resources/DWARF/Turf",
+			);
+			name = "Upload Bugsnag dSYM";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = "/usr/bin/env ruby";
+			shellScript = "# Set DISABLE_COCOAPODS_BUGSNAG=YES via Xcode's Build Settings, xcconfig or xcodebuild to skip upload\nif ENV['DISABLE_COCOAPODS_BUGSNAG'] == 'YES'\n  puts 'Skipping dSYM upload'\n  return\nend\n\n# Attempt to get the API key from an environment variable (or Xcode build setting)\napi_key = ENV[\"BUGSNAG_API_KEY\"]\n\n# If not present, attempt to lookup the value from the Info.plist\nunless api_key\n  info_plist_path = \"#{ENV[\"BUILT_PRODUCTS_DIR\"]}/#{ENV[\"INFOPLIST_PATH\"]}\"\n  plist_buddy_response = `/usr/libexec/PlistBuddy -c \"print :bugsnag:apiKey\" \"#{info_plist_path}\"`\n  plist_buddy_response = `/usr/libexec/PlistBuddy -c \"print :BugsnagAPIKey\" \"#{info_plist_path}\"` if !$?.success?\n  api_key = plist_buddy_response if $?.success?\nend\n\nfail(\"No Bugsnag API key detected - add your key to your Info.plist or BUGSNAG_API_KEY environment variable\") unless api_key\n\nif ENV['ENABLE_USER_SCRIPT_SANDBOXING'] == 'YES'\n  count = ENV['SCRIPT_INPUT_FILE_COUNT'].to_i\n  abort 'error: dSYMs must be specified as build phase \"Input Files\" because ENABLE_USER_SCRIPT_SANDBOXING is enabled' unless count > 0\n  dsyms = []\n  for i in 0 .. count - 1\n    file = ENV[\"SCRIPT_INPUT_FILE_#{i}\"]\n    next if file.end_with? '.plist'\n    if File.exist? file\n      dsyms.append file\n    else\n      abort \"error: cannot read #{file}\" unless ENV['DEBUG_INFORMATION_FORMAT'] != 'dwarf-with-dsym'\n    end\n  end\nelse\n  dsyms = Dir[\"#{ENV['DWARF_DSYM_FOLDER_PATH']}/*/Contents/Resources/DWARF/*\"]\nend\n\ndsyms.each do |dsym|\n  Process.detach Process.spawn('/usr/bin/curl', '--http1.1',\n    '-F', \"apiKey=#{api_key}\",\n    '-F', \"dsym=@#{dsym}\",\n    '-F', \"projectRoot=#{ENV['PROJECT_DIR']}\",\n    'https://upload.bugsnag.com/',\n    %i[err out] => :close\n  )\nend\n";
+			showEnvVarsInLog = 0;
+		};
+		ECD74EC2B81111E721502FA0 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AriesMobile/Pods-AriesMobile-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AriesMobile/Pods-AriesMobile-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AriesMobile/Pods-AriesMobile-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+				13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */,
+				4A86164C2AC41A4C00055E86 /* PhotoModule.swift in Sources */,
+				4A8D951E2A5FED1700344C1B /* SwiftBridge.m in Sources */,
+				4A8D951B2A5FE8DF00344C1B /* PedometerModule.swift in Sources */,
+				4A285B3B2A6E997100E5CC74 /* WorkoutModule.swift in Sources */,
+				4A5261DD2B061A72008E532B /* VoiceGuideModule.swift in Sources */,
+				4A285B392A6E997100E5CC74 /* WorkoutModule+Utils.swift in Sources */,
+				4AC22BD82B62017000CE3ACA /* NativeUtilModule.swift in Sources */,
+				4AFA64A62A6E86EF007A720D /* Helper.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A75B73D2BDB8E2800DFC624 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A75B7442BDB8E2800DFC624 /* NotificationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A87AF052BDB9F1600654EB8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A87AF062BDB9F1600654EB8 /* NotificationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB231E32A53E3F7004951DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AB231E52A53E3F7004951DF /* main.m in Sources */,
+				4AB231E42A53E3F7004951DF /* AppDelegate.mm in Sources */,
+				4A86164D2AC41A4C00055E86 /* PhotoModule.swift in Sources */,
+				4A8D951F2A5FED1700344C1B /* SwiftBridge.m in Sources */,
+				4A8D951C2A5FE8DF00344C1B /* PedometerModule.swift in Sources */,
+				4A285B3C2A6E997100E5CC74 /* WorkoutModule.swift in Sources */,
+				4A5261DE2B061A72008E532B /* VoiceGuideModule.swift in Sources */,
+				4A285B3A2A6E997100E5CC74 /* WorkoutModule+Utils.swift in Sources */,
+				4AC22BD92B62017000CE3ACA /* NativeUtilModule.swift in Sources */,
+				4AFA64A72A6E86EF007A720D /* Helper.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4A75B7472BDB8E2800DFC624 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4A75B7402BDB8E2800DFC624 /* OneSignalNotificationServiceExtension */;
+			targetProxy = 4A75B7462BDB8E2800DFC624 /* PBXContainerItemProxy */;
+		};
+		4AB4A6E02BDBCE15001A38AD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4A87AF032BDB9F1600654EB8 /* OneSignalNotificationServiceExtension Dev */;
+			targetProxy = 4AB4A6DF2BDBCE15001A38AD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E48C020DB27AED2DB4FE97F1 /* Pods-AriesMobile.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(inherited)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = AriesMobile/AriesMobile.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 120;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = W2X28SLJUZ;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = AriesMobile/Info.prod.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Peak;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.7.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lusiolabs.aries.mobile.prod;
+				PRODUCT_NAME = AriesMobile;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development com.lusiolabs.aries.mobile.prod";
+				SWIFT_OBJC_BRIDGING_HEADER = "AriesMobile/AriesMobile-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FBDAB42660A18EDF99C86389 /* Pods-AriesMobile.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(inherited)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = AriesMobile/AriesMobile.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 120;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = W2X28SLJUZ;
+				INFOPLIST_FILE = AriesMobile/Info.prod.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Peak;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.7.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lusiolabs.aries.mobile.prod;
+				PRODUCT_NAME = AriesMobile;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AdHoc com.lusiolabs.aries.mobile.prod";
+				SWIFT_OBJC_BRIDGING_HEADER = "AriesMobile/AriesMobile-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		4A75B7492BDB8E2800DFC624 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D080F0FCD006B909B0F8AA99 /* Pods-OneSignalNotificationServiceExtension.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 120;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = W2X28SLJUZ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.prod.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = OneSignalNotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.7.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lusiolabs.aries.mobile.prod.notificationextension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development com.lusiolabs.aries.mobile.prod.notificationextension";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4A75B74A2BDB8E2800DFC624 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 45231BA19062431BC41747B0 /* Pods-OneSignalNotificationServiceExtension.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 120;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = W2X28SLJUZ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.prod.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = OneSignalNotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.7.1;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lusiolabs.aries.mobile.prod.notificationextension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AdHoc com.lusiolabs.aries.mobile.prod.notificationextension";
+				SKIP_INSTALL = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4A87AF0D2BDB9F1600654EB8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 706DA46F0C986540D468CA54 /* Pods-OneSignalNotificationServiceExtension Dev.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 120;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = W2X28SLJUZ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.dev.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = OneSignalNotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.7.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lusiolabs.aries.mobile.dev.notificationextension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development com.lusiolabs.aries.mobile.dev.notificationextension";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4A87AF0E2BDB9F1600654EB8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E29FFFEC99F9D5FD693B8C1 /* Pods-OneSignalNotificationServiceExtension Dev.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 120;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = W2X28SLJUZ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OneSignalNotificationServiceExtension/Info.dev.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = OneSignalNotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.7.1;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lusiolabs.aries.mobile.dev.notificationextension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AdHoc com.lusiolabs.aries.mobile.dev.notificationextension";
+				SKIP_INSTALL = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4AB231EF2A53E3F7004951DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B4242A1DE3DD235154A56141 /* Pods-AriesMobile Dev.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "AriesMobile/AriesMobile Dev.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 120;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = W2X28SLJUZ;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = AriesMobile/Info.dev.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Peak Dev";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.7.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lusiolabs.aries.mobile.dev;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development com.lusiolabs.aries.mobile.dev";
+				SWIFT_OBJC_BRIDGING_HEADER = "AriesMobile/AriesMobile-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		4AB231F02A53E3F7004951DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0B5FA878A7520B5745FF4F82 /* Pods-AriesMobile Dev.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "AriesMobile/AriesMobile Dev.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 120;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = W2X28SLJUZ;
+				INFOPLIST_FILE = AriesMobile/Info.dev.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Peak Dev";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.7.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lusiolabs.aries.mobile.dev;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AdHoc com.lusiolabs.aries.mobile.dev";
+				SWIFT_OBJC_BRIDGING_HEADER = "AriesMobile/AriesMobile-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4AB231F32A53E43D004951DF /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+					_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION,
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon-Samples/ReactCommon_Samples.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers/react/nativemodule/core",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon-Samples/ReactCommon_Samples.framework/Headers/platform/ios",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-NativeModulesApple/React_NativeModulesApple.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers/react/renderer/graphics/platform/ios",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-Fabric/React_Fabric.framework/Headers/react/renderer/components/view/platform/cxx",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-Fabric/React_Fabric.framework/Headers/react/renderer/components/view/platform/cxx",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+				);
+				OTHER_LDFLAGS = "$(inherited)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				USE_HERMES = true;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4AB231F32A53E43D004951DF /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION,
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon-Samples/ReactCommon_Samples.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers/react/nativemodule/core",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon-Samples/ReactCommon_Samples.framework/Headers/platform/ios",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-NativeModulesApple/React_NativeModulesApple.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers/react/renderer/graphics/platform/ios",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-Fabric/React_Fabric.framework/Headers/react/renderer/components/view/platform/cxx",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-Fabric/React_Fabric.framework/Headers/react/renderer/components/view/platform/cxx",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+				);
+				OTHER_LDFLAGS = "$(inherited)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "AriesMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A75B74B2BDB8E2800DFC624 /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A75B7492BDB8E2800DFC624 /* Debug */,
+				4A75B74A2BDB8E2800DFC624 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A87AF0C2BDB9F1600654EB8 /* Build configuration list for PBXNativeTarget "OneSignalNotificationServiceExtension Dev" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A87AF0D2BDB9F1600654EB8 /* Debug */,
+				4A87AF0E2BDB9F1600654EB8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4AB231EE2A53E3F7004951DF /* Build configuration list for PBXNativeTarget "AriesMobile Dev" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AB231EF2A53E3F7004951DF /* Debug */,
+				4AB231F02A53E3F7004951DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "AriesMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}
